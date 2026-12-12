@@ -1,2 +1,5 @@
 *.qplug text eol=lf
 *.lua text eol=lf
+LICENSE text eol=lf
+LUCIDE-LICENSE.txt text eol=lf
+NOTICE text eol=lf

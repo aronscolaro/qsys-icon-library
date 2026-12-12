@@ -21,12 +21,14 @@ jobs:
       - name: Build and verify plugin source
         shell: pwsh
         run: |
+          $expected = (Get-FileHash -LiteralPath 'dist/Icon Library.qplug' -Algorithm SHA256).Hash
           npm ci
           if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed.' }
           npm run build
           if ($LASTEXITCODE -ne 0) { throw 'Plugin build failed.' }
-          git diff --exit-code -- 'dist/Icon Library.qplug'
-          if ($LASTEXITCODE -ne 0) { throw 'The generated plugin differs from the release source.' }
+          if ((Get-FileHash -LiteralPath 'dist/Icon Library.qplug' -Algorithm SHA256).Hash -ne $expected) {
+            throw 'The generated plugin differs from the release source.'
+          }
       - name: Check out Q-SYS Plugin Encryption Tool
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
