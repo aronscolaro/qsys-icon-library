@@ -1,12 +1,19 @@
 # Icon Library for Q-SYS
 
-**Q-SYS plugin version 1.0.0.0** · [Download the latest GitHub release](https://github.com/aronscolaro/qsys-icon-library/releases/latest)
+<!-- current-main-package -->
+**Developed by Aron Scolaro** · [GPLv3](LICENSE) · Version 1.0.1
+
+[Download the current Q-SYS package](https://github.com/aronscolaro/qsys-icon-library/raw/refs/heads/main/downloads/qsys-icon-library.zip) · [SHA-256](downloads/SHA256SUMS.txt)
+
+Install the files in `Plugins/`. The archive includes the corresponding editable code in `Source/`. Install only one format for each plugin ID.
+
+Designer can request the property list before creating the component. The library supplies an empty list and preserves its original component ID and four pages.
 
 One component contains 2,275 Lucide icons, 12 animated AV presets, and 12 independently configurable icon controls. The preset controls start with Blinds, Lighting, Loading, Volume, Microphone, Fan, Projector, Playback, Retractable Screen, Progress, Network, and Power.
 
 ## Install and copy into a UCI
 
-1. Open the `.qplug` file on the Windows PC running Q-SYS Designer and accept the installation prompt. You can also copy it to `Documents\QSC\Q-SYS Designer\Plugins` and restart Designer. Add **Icon Library** from **Schematic Elements → Plugins**. [Q-SYS custom plugin installation](https://support.qsys.com/application-notes/how-to-%7C-installing-custom-plugins-to-q-sys-designer)
+1. Open `Plugins/Icon-Library.qplugx` on the Windows PC running Q-SYS Designer and accept the installation prompt. You can also copy it to `Documents\QSC\Q-SYS Designer\Plugins` and restart Designer. Add **Icon Library** from **Schematic Elements → Plugins**. [Q-SYS custom plugin installation](https://support.qsys.com/application-notes/how-to-%7C-installing-custom-plugins-to-q-sys-designer)
 2. Open the component. In **Emulate (F6)**, use **Source**, **Search** and **Icon** to choose artwork. Select a **Target Slot**, click **Apply to Slot**, and save the design to retain the settings. The **Slots** tabs provide animation, color, stroke, and duration settings for each icon. [Q-SYS Designer modes](https://help.qsys.com/q-sys_10.0/Content/Q-Sys_Designer/002_Getting_Started.htm)
 3. Return to **Design mode (F7)**. From the **Library** tab, select the numbered icon buttons you want, then copy and paste them into the UCI. Each pasted button stays linked to its numbered slot. Use a different slot for each icon that needs independent feedback, and add another component when the design needs more slots. [Q-SYS UCI control placement](https://help.qsys.com/q-sys_10.1/content/Schematic_Library/uci_customization.htm)
 

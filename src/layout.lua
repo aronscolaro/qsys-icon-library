@@ -1,7 +1,9 @@
+-- Developed by Aron Scolaro
+-- SPDX-License-Identifier: GPL-3.0-only
 PluginInfo = {
   Name = "Utilities~Icon Library",
-  Version = "1.0.0.0",
-  BuildVersion = "1.0.0.0",
+  Version = "1.0.1.0",
+  BuildVersion = "1.0.1.0",
   Id = "3209cb64-f1b3-4571-92b5-eb3676dbc294",
   Author = "Aron Scolaro",
   Description = "Search and reuse still or animated icon controls in a Q-SYS UCI."
@@ -33,6 +35,10 @@ function GetPages()
   local result = {}
   for _, page in ipairs(PAGES) do result[#result + 1] = { name = page } end
   return result
+end
+
+function GetProperties()
+  return {}
 end
 
 function GetControls()
@@ -125,6 +131,7 @@ function GetControlLayout(props)
 
   box(0, 0, 960, 583, background)
   label("Icon Library", 24, 16, 420, 33, 26)
+  label("Developed by Aron Scolaro  ·  GPLv3", 626, 19, 310, 25, 13, muted)
   if page == 1 then
     label(LIBRARY_SIZE .. " icons  ·  Copy the numbered controls to a UCI in Design mode.", 25, 54, 880, 22, 13, muted)
     box(24, 90, 542, 469, panel)
