@@ -1,15 +1,43 @@
 # Icon Library for Q-SYS
 
-<!-- current-main-package -->
-**Developed by Aron Scolaro** · [GPLv3](LICENSE) · Version 1.0.1
+![Version 1.0.1](docs/badges/version.svg) ![Q-SYS Designer 10.5.1 F6](docs/badges/designer.svg) [![License GPLv3](docs/badges/license.svg)](LICENSE)
 
-[Download the current Q-SYS package](https://github.com/aronscolaro/qsys-icon-library/raw/refs/heads/main/downloads/qsys-icon-library.zip) · [SHA-256](downloads/SHA256SUMS.txt)
+Search 2,275 Lucide icons and 12 AV presets, then assign them to 12 independent UCI controls. Each slot has its own colors, animation and feedback.
 
-Install the files in `Plugins/`. The archive includes the corresponding editable code in `Source/`. Install only one format for each plugin ID.
+[![Download Q-SYS ZIP](docs/badges/download.svg)](https://github.com/aronscolaro/qsys-icon-library/raw/refs/heads/main/downloads/qsys-icon-library.zip)　[SHA-256](downloads/SHA256SUMS.txt)　·　**Developed by Aron Scolaro**　·　[aronscolaro.com](https://aronscolaro.com)
 
-Designer can request the property list before creating the component. The library supplies an empty list and preserves its original component ID and four pages.
+![Icon Library with 12 positions and a preview of the Blinds icon](docs/images/icon-library-01-library.png)
 
-One component contains 2,275 Lucide icons, 12 animated AV presets, and 12 independently configurable icon controls. The preset controls start with Blinds, Lighting, Loading, Volume, Microphone, Fan, Projector, Playback, Retractable Screen, Progress, Network, and Power.
+The Library shows the numbered controls you can copy to a UCI. The Loading indicator in slot 03 stays hidden while idle.
+
+Try **camera** in Search, choose **Slot 01** and press **Apply to Slot**. In Design mode, copy the numbered control to the UCI.
+
+Extract the ZIP and install **Plugins/Icon-Library.qplugx**. Keep one installed copy per plugin ID.
+
+## Panels and properties
+
+Captured in Q-SYS Designer 10.5.1 on Windows in local emulation (F6).
+
+<details>
+<summary>Search and assignment</summary>
+
+![Search for camera with four matches and a camera assigned to slot 01](docs/images/icon-library-02-camera.png)
+
+</details>
+
+<details>
+<summary>Slot feedback and animation</summary>
+
+![Colors, animation and feedback for the first four slots](docs/images/icon-library-03-slots.png)
+
+</details>
+
+<details>
+<summary>Designer properties</summary>
+
+![Icon Library debug property](docs/images/icon-library-properties.png)
+
+</details>
 
 ## Install and copy into a UCI
 
@@ -39,7 +67,7 @@ Run `npm ci` and `npm run build` from this repository to generate [Icon Library.
 
 Local checks exercised all four layout pages, catalog pagination, persisted assignments, levels, palette changes, motion, and timer start/stop in Lua with simulated Q-SYS APIs. The SVG check parsed 2,275 Lucide artworks and 252 AV frames.
 
-Native validation in Q-SYS Designer and on a Core and touch panel is pending. The acceptance check is to install the plugin, assign an icon in Emulate, copy two numbered controls into a UCI, and check independent feedback, colors, and animation on the panel.
+Search and assignment were verified in F6. A Core and touch panel are still needed for the full workflow. The acceptance check is to install the plugin, assign an icon in Emulate, copy two numbered controls into a UCI, and check independent feedback, colors, and animation on the panel.
 
 ## License
 
